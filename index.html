@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guía MedTutor: Guardián</title>
+    <style>
+        :root {
+            --primary: #2c7a7b; /* Verde médico confiable */
+            --secondary: #e6fffa;
+            --text: #2d3748;
+            --warning: #c05621;
+            --action: #38a169; /* Verde botón acción */
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--text);
+            max-width: 600px; /* Optimizado para celular */
+            margin: 0 auto;
+            padding: 15px;
+            background-color: #f0f4f8;
+        }
+        header {
+            background-color: var(--primary);
+            color: white;
+            padding: 30px 20px;
+            border-radius: 15px;
+            text-align: center;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        h1 { margin: 0; font-size: 2em; letter-spacing: -0.5px; }
+        p.subtitle { margin-top: 10px; opacity: 0.9; font-size: 1.1em; }
+        
+        h2 { color: var(--primary); font-size: 1.4em; margin-top: 30px; border-bottom: 2px solid #cbd5e0; padding-bottom: 5px; }
+        
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            margin-bottom: 15px;
+        }
+        
+        /* EL BOTÓN MÁGICO */
+        .big-button {
+            display: block;
+            background-color: var(--action);
+            color: white;
+            text-decoration: none;
+            text-align: center;
+            padding: 20px;
+            border-radius: 15px;
+            font-size: 1.3em;
+            font-weight: bold;
+            box-shadow: 0 4px 10px rgba(56, 161, 105, 0.3);
+            transition: transform 0.2s;
+            margin: 20px 0;
+        }
+        .big-button:active { transform: scale(0.98); }
+        .big-button span { display: block; font-size: 0.8em; font-weight: normal; opacity: 0.9; margin-top: 5px; }
+
+        .example-box {
+            background-color: var(--secondary);
+            border-left: 4px solid var(--primary);
+            padding: 15px;
+            margin: 10px 0;
+            font-style: italic;
+            font-size: 0.95em;
+        }
+
+        .warning-box {
+            background-color: #fffaf0;
+            border: 2px solid var(--warning);
+            border-radius: 8px;
+            padding: 15px;
+            color: #742a2a;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        .icon { font-size: 1.5em; vertical-align: middle; margin-right: 10px; }
+        
+        /* Instrucciones de instalación */
+        .install-guide {
+            font-size: 0.9em;
+            color: #4a5568;
+            background: #edf2f7;
+            padding: 15px;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>MedTutor: Guardián</h1>
+        <p class="subtitle">Tu asistente de salud personal</p>
+    </header>
+
+    <!-- ACCESO DIRECTO -->
+    <a href="https://gemini.google.com/gem/1R1PxGK0co6wcP_jcZoqYuFqE8JDol9ex?usp=sharing" class="big-button" target="_blank">
+        👉 ABRIR ASISTENTE
+        <span>Clic aquí para empezar</span>
+    </a>
+
+    <div class="card">
+        <h2>📱 Cómo guardarlo en el celular</h2>
+        <div class="install-guide">
+            <p>Para no perderlo, guárdalo como una App:</p>
+            <p><strong>En Android (Samsung/Motorola/Xiaomi):</strong><br>
+            1. Toca el botón de arriba.<br>
+            2. Toca los 3 puntitos del navegador (⋮).<br>
+            3. Selecciona <strong>"Agregar a la pantalla principal"</strong>.</p>
+            
+            <p><strong>En iPhone:</strong><br>
+            1. Toca el botón de arriba.<br>
+            2. Toca el botón compartir (cuadrito con flecha).<br>
+            3. Selecciona <strong>"Agregar a Inicio"</strong>.</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>¿Para qué sirve?</h2>
+        <p>Es una inteligencia artificial entrenada por Cristian para:</p>
+        <ul style="padding-left: 20px;">
+            <li>✅ Explicar dolores o síntomas simples.</li>
+            <li>✅ Revisar si un remedio casero es seguro.</li>
+            <li>✅ Entender recetas médicas difíciles.</li>
+            <li>✅ Traducir "idioma doctor" a español normal.</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <div class="warning-box">
+            🛑 ¡ALTO! LEER PRIMERO<br>
+            <span style="font-weight: normal; font-size: 0.9em;">
+            Esto NO sustituye al doctor. Si tienes <strong>dolor de pecho, falta de aire o te sientes muy mal</strong>, ve a URGENCIAS inmediatamente.</span>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>Ejemplos: ¿Qué le puedo preguntar?</h2>
+        <p>Copia y pega estas frases para probar:</p>
+
+        <p><strong>🤕 Si tienes un dolor:</strong></p>
+        <div class="example-box">
+            "Me duele la rodilla cuando va a llover. ¿Qué me puedo poner hoy para aliviarlo?"
+        </div>
+
+        <p><strong>💊 Si tienes dudas de pastillas:</strong></p>
+        <div class="example-box">
+            "El doctor me recetó Losartán. ¿Para qué sirve y qué comidas debo evitar?"
+        </div>
+
+        <p><strong>🍵 Remedios caseros:</strong></p>
+        <div class="example-box">
+            "¿Es verdad que el té de jamaica ayuda a bajar la presión? ¿Cómo me lo tomo?"
+        </div>
+    </div>
+
+    <footer style="text-align: center; margin-top: 30px; color: #a0aec0; font-size: 0.8em;">
+        Hecho con ❤️ por Cristian.<br>
+        Verificado por MedTutor 10.0
+    </footer>
+
+</body>
+</html>
